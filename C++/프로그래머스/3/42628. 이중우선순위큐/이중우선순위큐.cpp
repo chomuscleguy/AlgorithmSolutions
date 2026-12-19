@@ -13,9 +13,9 @@ vector<int> solution(vector<string> operations) {
 			ms.insert(stoi(s.substr(2)));
 		else if (!ms.empty())
 			if (s == "D 1")
-				ms.erase(*ms.rbegin());
+				ms.erase(prev(ms.end()));
 			else if (s == "D -1")
-				ms.erase(*ms.begin());
+				ms.erase(ms.begin());
 	}
 
 	if (ms.empty())
